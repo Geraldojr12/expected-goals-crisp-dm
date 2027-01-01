@@ -1,0 +1,10 @@
+# Dados: cada pessoa baixa da StatsBomb rodando o notebook
+dados/
+
+# Ambientes virtuais
+.venv/
+env_jupyter/
+
+# Arquivos temporários do Jupyter e do Python
+.ipynb_checkpoints/
+__pycache__/
